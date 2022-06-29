@@ -15,3 +15,26 @@ use dashed line to separare checks from main body
 
 ## Processing script format
 
+`## <single line description>
+
+## REQUIRES the following variables from config file
+# <comma separated list>
+
+## REQUIRES the following software
+# <comma separated list>
+
+## INPUT
+# <description of file>
+
+## OUTPUT
+# *
+
+## (command line) VARIABLES
+
+#-------------------------------#
+
+MAIN 
+`
+where MAIN is the code body of the script
+Start with an intiation statement 
+End with completion statement. 
