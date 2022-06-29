@@ -19,3 +19,5 @@ where R parameters are likely to be changed by users, those scripts will have sp
 
 All updates/ progress messages derived from processing scripts rather than job submission. Job submission scripts might want time stamps at start and end to set processing time. 
 
+## sample sheets
+all* modalities expect a sample sheet of a specified format (see individual wikis for details). This can be used to automate the scripts and make them more generalisable...
