@@ -13,3 +13,8 @@ The format of the config file is
 some modalities also have an r config file, config.r, this contains default parameters that will be used if no alternatives are provided. 
 
 where R parameters are likely to be changed by users, those scripts will have specific configs, with distinct names. These need to be specified in the README and a description of how to populate. if a user wants to run their own parameters, they can provide an additional config file which will override the default parameters. 
+
+
+## Messages
+
+All updates/ progress messages derived from processing scripts rather than job submission. Job submission scripts might want time stamps at start and end to set processing time. 
