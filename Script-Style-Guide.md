@@ -1,3 +1,6 @@
+## Coding style
+
+comments are preceeded by 1 `#`, Where scripts are organised into sections, section headers are all CAPITALS
 
 ## Script naming conventions
 Job submission scripts to be numbered. Numbers should be sequential even even task aren't necessarily.
@@ -11,7 +14,7 @@ SLURM scheduler
 
 Start with a series of check to confirm variables are as expected.
 
-use dashed line to separare checks from main body
+use dashed line to separate checks from main body
 
 ## Processing script format
 
@@ -36,5 +39,5 @@ use dashed line to separare checks from main body
 MAIN 
 `
 where MAIN is the code body of the script
-Start with an intiation statement 
+Start with an initiation statement 
 End with completion statement. 
