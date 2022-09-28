@@ -42,9 +42,7 @@ use dashed line to separate checks from main body
 
 `#-------------------------------#`
 
-`MAIN`
-
-Where MAIN is the code body of the script
+`MAIN` where MAIN is the code body of the script
 
 Start with an initiation statement 
 
