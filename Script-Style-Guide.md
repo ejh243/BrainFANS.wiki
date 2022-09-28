@@ -23,15 +23,19 @@ use dashed line to separate checks from main body
 `## <single line description>`
 
 `## REQUIRES the following variables from config file`
+
 `# <comma separated list>`
 
 `## REQUIRES the following software`
+
 `# <comma separated list>`
 
 `## INPUT`
+
 `# <description of file>`
 
 `## OUTPUT`
+
 `# *`
 
 `## (command line) VARIABLES`
@@ -40,6 +44,8 @@ use dashed line to separate checks from main body
 
 `MAIN`
 
-where MAIN is the code body of the script
+Where MAIN is the code body of the script
+
 Start with an initiation statement 
+
 End with completion statement. 
