@@ -1,12 +1,14 @@
 ## Coding style
 
-comments are preceeded by 1 `#`, Where scripts are organised into sections, section headers are all CAPITALS
+Comments are preceded by 1 `#`.
+Where scripts are organised into sections, section headers are all CAPITALS
+Four '####' indicate the header style of the following command's output.
 
 ## Script naming conventions
-Job submission scripts to be numbered. Numbers should be sequential even even task aren't necessarily.
-Job submission scripts that "start" with batch, indicated an array job with some element of parallelisation across samples (not nesseccariy 1 job per sample).
+Job submission scripts to be numbered. Numbers should be sequential even if task aren't necessarily.
+Job submission scripts that "start" with batch, indicated an array job with some element of parallelisation across samples (not necessarily 1 job per sample).
 
-processing scripts not numbered.
+Processing scripts not numbered.
 
 ## Job submission script format
 
@@ -18,26 +20,26 @@ use dashed line to separate checks from main body
 
 ## Processing script format
 
-`## <single line description>
+`## <single line description>`
 
-## REQUIRES the following variables from config file
-# <comma separated list>
+`## REQUIRES the following variables from config file`
+`# <comma separated list>`
 
-## REQUIRES the following software
-# <comma separated list>
+`## REQUIRES the following software`
+`# <comma separated list>`
 
-## INPUT
-# <description of file>
+`## INPUT`
+`# <description of file>`
 
-## OUTPUT
-# *
+`## OUTPUT`
+`# *`
 
-## (command line) VARIABLES
+`## (command line) VARIABLES`
 
-#-------------------------------#
+`#-------------------------------#`
 
-MAIN 
-`
+`MAIN`
+
 where MAIN is the code body of the script
 Start with an initiation statement 
 End with completion statement. 
