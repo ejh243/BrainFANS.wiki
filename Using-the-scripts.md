@@ -12,4 +12,6 @@ Briefly, jobs should be submitted from the `scripts/sequencing-OR-array/` folder
 
 If the job is an array, numbers should be zero-based: `--array=0-<number of batch jobs>`  
 
+Please read the READMEs for more detailed, modality-specific instructions.
+
 If you have any problems using the scripts, please see [Troubleshooting](https://github.com/ejh243/BrainFANS/wiki/Troubleshooting), contact j.m.shields@exeter.ac.uk or post an issue.
