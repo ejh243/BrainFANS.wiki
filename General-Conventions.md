@@ -1,3 +1,10 @@
+## Naming convention
+
+File and directory names should be in lower camel case. Abbreviations such as DNA retain their capitalisation, e.g.:
+
+    ATACSeq/
+    sampleSheet.csv
+
 ## Directory structure
 
 The scripts and the data they run on follow a standardised directory structure so that scripts are generalisable. 
@@ -76,14 +83,92 @@ The format of the config file is
     ## parameters
 
 
+The project name defined on the command line (as the first supplied flag) is passed to the config file as `$PROJECT`. This is required by the script and is used to define all following data directories, e.g.:
+
+```
+## Data filepaths
+export DATADIR=<path/to/data/directory/<data-modality>/${PROJECT}
+export METADIR=${DATADIR}/0_metadata
+export RAWDATADIR=${DATADIR}/1_raw
+export FASTQCDIR=${RAWDATADIR}/fastqc
+export TRIMDIR=${DATADIR}/2_trimmed
+export ALIGNEDDIR=${DATADIR}/3_aligned
+```
+
 Some modalities also have an r config file, `config.r`, this contains default parameters that will be used if no alternatives are provided. 
 
 Where R parameters are likely to be changed by users, those scripts will have specific configs, with distinct names. These need to be specified in the README and a description of how to populate. If a user wants to run their own parameters, they can provide an additional config file which will override the default parameters. 
+
+## Sample sheets
+All* modalities expect a sample sheet of a specified format to be found here `${DATADIR}/0_metadata/sampleSheet.csv` This can be used to automate the scripts and make them more generalisable.
+
+The following column names (case-sensitive) are required by the scripts:
+
+
+cohort | sampleID | sampleName | target | fraction | individualID | tissue | readName 
+-- | -- | -- | -- | -- | -- | -- | -- 
+
+If control data is present, these columns must also be specified:
+
+controlID | controlName | controlReadName
+-- | -- | -- 
 
 
 ## Messages
 
 All updates/progress messages derived from processing scripts rather than job submission. Job submission scripts might want time stamps at start and end to set processing time. 
 
-## Sample sheets
-All* modalities expect a sample sheet of a specified format (see individual wikis for details). This can be used to automate the scripts and make them more generalisable...
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
