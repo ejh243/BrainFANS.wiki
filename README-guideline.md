@@ -83,6 +83,16 @@ Performs pre-analysis of ATAC-seq data, including pre-alignment quality control,
   - `ALIGN`: Align samples. Run only alignment.sh on samples.
   - `ENCODE`: Calculation of ENCODE QC metrics.
 
+##### -outputs-
+- FASTQC: FastQC results (includes reports) in /1_raw/fastqc
+- TRIM: FastP results (includes _trimmed.fastq.gz_ reads and reports) in /2_trimmed
+- ALIGN: Aligned reads in /3_aligned
+   - _dupMetrics.txt_ : duplicates report
+   - _.filt.nodup.bam_ : filtered, no duplicated aligned reads
+   - _.filt.nodup.bam.bai_ : index final bam file
+- ENCODE : ENCODE QC metrics results in /3_aligned/ENCODEMetrics
+   - _.flagstat.qc_
+   - .pbc.qc_
 }
 
 ### <Step 2>
